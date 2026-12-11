@@ -1,6 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 int main() {
-	cout << "Working on feature branch" << endl; 
+	cout << "Hello from B!" << endl; 
 	return 0; 
 }
